@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>i-Search - Contacto | UTL</title>
+  <link rel="icon" type="image/png" href="imagenes/Logo-Isearch.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Joti+One&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <div class="user">
+          <div class="avatar">
+            <img src="imagenes/user.png" alt="Avatar de usuario" class="img-fluid">
+          </div>
+          <span class="username">Usuario UTL</span>
+        </div>
+        <button class="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#menuLateral" aria-controls="menuLateral" aria-expanded="false" aria-label="Abrir menú">
+          ☰
+        </button>
+      </div>
+
+      <nav class="nav collapse d-md-flex" id="menuLateral">
+        <a href="inicio.html" class="nav-item">Inicio</a>
+        <a href="mis-reportes.html" class="nav-item">Mis reportes</a>
+        <a href="reportar.html" class="nav-item">+Reportar objeto</a>
+        <a href="notificaciones.html" class="nav-item">Notificaciones</a>
+        <a href="contacto.html" class="nav-item activo">Contacto</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="top">
+        <a href="index.html" class="logout" title="Cerrar sesión">
+          <img src="imagenes/cerrar-sesion.png" alt="Cerrar sesión">
+        </a>
+      </header>
+
+      <section class="feed">
+        <h1 class="feed-t">¿Necesitas ayuda? <br>Contáctanos</h1>
+
+        <div class="cards">
+          <article class="card">
+            <h2 class="h5 mb-2">Encargado de edificio</h2>
+            <ul class="edificio-list">
+              <li><button type="button" class="edificio-btn" data-edificio="A">A</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="B">B</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="C">C</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="D">D</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="E">E</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="F">F</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="LAP">LAP</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="LBP">LBP</button></li>
+              <li><button type="button" class="edificio-btn" data-edificio="LCP">LCP</button></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h5 mb-2">Servicios Escolares</h2>
+            <ul class="edificio-list">
+              <li><button type="button" class="edificio-btn" data-edificio="CVD">CVD</button></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <footer class="app-footer">
+        i-Search UTL © 2026 — Prototipo Front-End
+      </footer>
+    </main>
+
+  </div>
+
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="modalContactoTitulo">Información de contacto</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body" id="modalContactoCuerpo"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
